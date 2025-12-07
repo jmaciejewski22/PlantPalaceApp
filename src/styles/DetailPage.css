@@ -1,0 +1,148 @@
+/* Root styling */
+:root {
+    --primary-color: #2c3e50; /* Dark blue-gray */
+    --background-color: #f9f9f9; /* Light gray */
+    --accent-color: #1e5631; /* Green */
+    --border-color: #000000; /* Black (Vertical Line) */
+    --table-alt-row: #e0e0e0; /* Slightly darker gray */
+}
+
+/* Centered page layout */
+.detail-page {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Page title */
+h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--accent-color);
+    margin-bottom: 30px;
+}
+
+/* Layout container (Desktop Mode) */
+.detail-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 20px;
+    position: relative; /* Ensures positioning for vertical line */
+}
+
+/* Vertical black line in desktop mode */
+.detail-content::after {
+    content: "";
+    width: 2px;
+    background-color: var(--border-color);
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    transform: translateX(-50%);
+}
+
+/* Left section (Plant Image & Details) */
+.plant-details {
+    flex: 1;
+    text-align: center;
+}
+
+/* Image styling */
+.detail-image {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+/* Text info - Ensures correct spacing */
+.detail-info p {
+    font-size: 1.2rem;
+    margin-bottom: 15px; /* Adjusts spacing */
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Right section (Harvest Table) */
+.harvests-section {
+    flex: 1;
+}
+
+/* Harvest table */
+.harvests-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+/* Table headers */
+.harvests-table th {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Table rows (ALL text centered) */
+.harvests-table td {
+    padding: 10px;
+    border: 1px solid var(--primary-color);
+    text-align: center;
+}
+
+/* Alternating row colors with accessibility contrast */
+.even-row {
+    background-color: var(--background-color); /* Light Gray */
+}
+
+.odd-row {
+    background-color: var(--table-alt-row); /* Slightly Darker Gray */
+}
+
+/* No harvests text */
+.no-harvests {
+    font-style: italic;
+    color: #777;
+}
+
+/* Back link button */
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 15px;
+    background-color: var(--accent-color);
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    background-color: #165a30;
+}
+
+/* Mobile View: Stack Sections & Remove Vertical Line */
+@media (max-width: 600px) {
+    .detail-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .detail-content::after {
+        display: none; /* Remove the vertical line in mobile view */
+    }
+
+    .plant-details, .harvests-section {
+        width: 100%; /* Ensure full width in mobile */
+        text-align: center;
+    }
+}

@@ -1,0 +1,61 @@
+/* Root variables for global theme */
+:root {
+    --primary-color: #2c3e50;  /* Dark blue-gray for text and borders */
+    --background-color: #f9f9f9;  /* Light gray background */
+    --accent-color: #27ae60;  /* Green accent color */
+}
+
+/* Reset all default browser styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--primary-color);
+    background-color: var(--background-color);
+    line-height: 1.6;
+}
+
+/* Centered main container */
+.App {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* General heading styles */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--primary-color);
+}
+
+/* Link styles */
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Loading and error messages */
+.loading, .error {
+    text-align: center;
+    margin: 40px 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .App {
+        padding: 10px;
+    }
+}

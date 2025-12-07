@@ -1,0 +1,116 @@
+/* Root styling */
+:root {
+    --primary-color: #2c3e50; /* Dark blue-gray */
+    --background-color: #f9f9f9; /* Light background */
+    --accent-color: #1e5631; /* Green accent */
+    --border-color: #2c3e50; /* Border color */
+    --highlight-color: #eaeaea; /* Slightly darker row */
+}
+
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page styling */
+.listing-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Page title */
+h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+}
+
+/* Collapsible sections */
+.location-section {
+    width: 100%;
+    margin-bottom: 30px; /* Space between locations */
+    border: none;
+}
+
+.location-section summary {
+    font-size: 1.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    color: var(--primary-color);
+    padding: 10px 0;
+}
+
+/* Container for plant cards */
+.plants-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+/* Plant cards */
+.plant-card {
+    display: flex;
+    align-items: center;
+    width: 350px;
+    border: 2px solid var(--border-color);
+    border-radius: 15px;
+    background-color: white;
+    padding: 15px;
+    gap: 15px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.plant-card:hover {
+    transform: scale(1.05);
+}
+
+/* Image styling */
+.plant-image-container {
+    flex-shrink: 0;
+}
+
+.plant-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--border-color);
+}
+
+/* Plant information styling */
+.plant-info {
+    text-align: left;
+}
+
+/* Plant name link */
+.plant-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+.plant-name:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .plant-card {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .plant-image {
+        width: 70px;
+        height: 70px;
+    }
+}
