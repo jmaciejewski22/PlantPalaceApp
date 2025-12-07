@@ -1,1 +1,2 @@
 # Plant-Palace
+# PlantPalaceApp
